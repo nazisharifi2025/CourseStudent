@@ -21,7 +21,7 @@ $result = $connection->query($query);
         <li class=" list-none hover:border-b font-bold font-serif"><a href="teacher.php">Teacher</a></li>
         <li class=" list-none hover:border-b font-bold font-serif"><a href="InnerJoin.php">Inner_Join</a></li>
         <li class=" list-none hover:border-b font-bold font-serif"><a href="leftJoin.php">Left_Join</a></li>
-        <li class=" list-none hover:border-b font-bold font-serif"><a href="rightJoin.php">Righte_Join</a></li>
+        <li class=" list-none hover:border-b font-bold font-serif"><a href="righteJoin.php">Righte_Join</a></li>
         <li class=" list-none hover:border-b font-bold font-serif"><a href="crossJoin.php">Cross_Join</a></li>
         <li class=" list-none hover:border-b font-bold font-serif"><a href="union.php">Union</a></li>
     </nav>
